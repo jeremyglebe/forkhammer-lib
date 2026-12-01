@@ -44,6 +44,10 @@
       {
         "id": "rifts",
         "type": "system"
+      },
+      {
+        "id": "wfrp2e",
+        "type": "system"
       }
     ]
   },
