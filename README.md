@@ -31,8 +31,8 @@ upstream Apache-2.0 `LICENSE` and fork `NOTICE`. It collects notices from every 
 package contributing runtime code and fails if a dependency's license text is absent.
 Keep all three files with copied or distributed builds.
 
-The Foundry version is `3.5.1.1`: upstream baseline 3.5.1 followed by fork revision 1.
-The npm package uses the matching SemVer `3.5.1-forkhammer.1`. Numeric manifest parts
+The Foundry version is `3.5.1.2`: upstream baseline 3.5.1 followed by fork revision 2.
+The npm package uses the matching SemVer `3.5.1-forkhammer.2`. Numeric manifest parts
 are intentional because Foundry's version comparison is not SemVer prerelease
 comparison. Source changes belong here; do not edit installed copies in Foundry Data.
 
@@ -72,7 +72,7 @@ Consumers declare a required library relationship in their own system manifest:
       {
         "id": "forkhammer-lib",
         "type": "module",
-        "compatibility": { "minimum": "3.5.1.1", "verified": "3.5.1.1" }
+        "compatibility": { "minimum": "3.5.1.2", "verified": "3.5.1.2" }
       }
     ]
   }

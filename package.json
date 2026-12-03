@@ -1,6 +1,6 @@
 {
   "name": "forkhammer-lib",
-  "version": "3.5.1-forkhammer.1",
+  "version": "3.5.1-forkhammer.2",
   "description": "A shared fork of Warhammer Library for custom Foundry VTT systems.",
   "type": "module",
   "main": "index.js",
