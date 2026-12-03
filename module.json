@@ -42,6 +42,10 @@
         "type": "system"
       },
       {
+        "id": "power-level",
+        "type": "system"
+      },
+      {
         "id": "rifts",
         "type": "system"
       },
